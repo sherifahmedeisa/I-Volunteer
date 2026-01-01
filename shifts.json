@@ -1,0 +1,67 @@
+{
+  "halls": [
+    {
+      "id": "hall1",
+      "name": "Hall 1",
+      "x": 50,
+      "y": 25,
+      "current": "Ahmed",
+      "next": "Mona"
+    },
+    {
+      "id": "hall2",
+      "name": "Hall 2",
+      "x": 50,
+      "y": 40,
+      "current": "Youssef",
+      "next": "Sara"
+    },
+    {
+      "id": "hall3",
+      "name": "Hall 3",
+      "x": 50,
+      "y": 55,
+      "current": "Omar",
+      "next": "Nour"
+    },
+    {
+      "id": "hall4",
+      "name": "Hall 4",
+      "x": 50,
+      "y": 70,
+      "current": "Khaled",
+      "next": "Aya"
+    }
+  ],
+
+  "gates": [
+    {
+      "id": "gate1",
+      "name": "Gate 1",
+      "x": 12,
+      "y": 15,
+      "current": ["Ali", "Hassan", "Mahmoud", "Tarek"]
+    },
+    {
+      "id": "gate2",
+      "name": "Gate 2",
+      "x": 88,
+      "y": 15,
+      "current": ["Salma", "Reem", "Nada", "Farah"]
+    },
+    {
+      "id": "gate3",
+      "name": "Gate 3",
+      "x": 12,
+      "y": 85,
+      "current": ["Mostafa", "Adel", "Ibrahim", "Karim"]
+    },
+    {
+      "id": "gate4",
+      "name": "Gate 4",
+      "x": 88,
+      "y": 85,
+      "current": ["Yara", "Lina", "Doaa", "Huda"]
+    }
+  ]
+}
